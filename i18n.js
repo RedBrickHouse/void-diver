@@ -58,7 +58,7 @@ window.I18N = {
     navAbout:"소개", navGameplay:"게임플레이", navFeatures:"게임플레이", navDivers:"다이버", navMedia:"스크린샷", navRoadmap:"로드맵", navNews:"소식", navEvents:"행사", navWishlist:"Steam 위시리스트",
     heroPresents:"",
     heroTagline:"다이브 / 탐사 / 탈출",
-    heroSub:"2.5D 픽셀 아트 협동 익스트랙션 액션 RPG<br>골동품점 <strong>발루샤</strong>의 점장이 되어 다이버를 심연으로 내려보내세요<br>던전에 잠든 유물을 회수해서 무사히 탈출하세요!",
+    heroSub:"2.5D 픽셀 아트 협동 익스트랙션 액션 RPG<br>골동품점 <strong>발루샤</strong>의 점장이 되어 다이버를 심연으로 내려보내고<br>던전에 잠든 유물을 회수해서 무사히 탈출하세요!",
     heroWishlist:"Steam 위시리스트", heroDiscord:"디스코드 참여", heroTrailer:"트레일러 보기",
     statReview:"매우 긍정적 (데모)", statCoopNum:"최대 3인", statCoop:"협동 플레이 (PvE)",
     heroScroll:"스크롤",
