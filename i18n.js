@@ -247,8 +247,7 @@ window.I18N = {
     var l = null;
     try { l = localStorage.getItem("vd_lang"); } catch (e) {}
     if (l && LANGS.indexOf(l) >= 0) return l;
-    var n = (navigator.language || "ko").slice(0,2);
-    return LANGS.indexOf(n) >= 0 ? n : "ko";
+    return "en";
   }
   if (document.readyState !== "loading") apply(initial());
   else document.addEventListener("DOMContentLoaded", function () { apply(initial()); });
