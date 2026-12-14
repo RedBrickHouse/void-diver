@@ -1,6 +1,8 @@
 /* VOID DIVER — i18n. Each language is transcreated natively (not translated from English). Facts grounded in the studio's press materials. Values may contain inline HTML. */
 window.I18N = {
   en: {
+    searchTitle: "VOID DIVER: Escape from the Abyss | Co-op Extraction RPG",
+    searchDescription: "Dive into a city swallowed by the Abyss in this 2.5D pixel art action RPG. Recover relics, escape with up to 3 players, and run the BALUSHA antique shop.",
     navAbout:"About", navGameplay:"Gameplay", navFeatures:"Gameplay", navDivers:"Divers", navMedia:"Media", navRoadmap:"Roadmap", navNews:"News", navEvents:"Events", navWishlist:"Wishlist on Steam",
     heroPresents:"",
     heroTagline:"Dive / Explore / Escape",
@@ -55,6 +57,8 @@ window.I18N = {
     footFine:""
   },
   ko: {
+    searchTitle: "보이드 다이버 VOID DIVER | 협동 익스트랙션 액션 RPG",
+    searchDescription: "보이드 다이버는 심연에 잠식된 도시를 탐험하는 2.5D 픽셀 아트 액션 RPG입니다. 최대 3명이 함께 유물을 회수해 탈출하고, 골동품점 BALUSHA를 운영하세요.",
     navAbout:"소개", navGameplay:"게임플레이", navFeatures:"게임플레이", navDivers:"다이버", navMedia:"스크린샷", navRoadmap:"로드맵", navNews:"소식", navEvents:"행사", navWishlist:"Steam 위시리스트",
     heroPresents:"",
     heroTagline:"다이브 / 탐사 / 탈출",
@@ -109,6 +113,8 @@ window.I18N = {
     footFine:""
   },
   ja: {
+    searchTitle: "ボイドダイバー：アビスからの脱出 | 協力型アクションRPG",
+    searchDescription: "深淵に呑まれた都市へ潜る、2.5DピクセルアートのアクションRPG。最大3人で遺物を回収して生還し、骨董品店「BALUSHA」を営みながら次の探索に備えよう。",
     navAbout:"概要", navGameplay:"ゲームプレイ", navFeatures:"ゲームプレイ", navDivers:"ダイバー", navMedia:"スクリーンショット", navRoadmap:"ロードマップ", navNews:"ニュース", navEvents:"イベント", navWishlist:"Steamでウィッシュリスト",
     heroPresents:"",
     heroTagline:"潜れ / 探れ / 脱出せよ",
@@ -163,6 +169,8 @@ window.I18N = {
     footFine:""
   },
   zh: {
+    searchTitle: "虚空潜者：逃出深渊 | 合作撤离动作 RPG",
+    searchDescription: "在这款 2.5D 像素风动作 RPG 中，潜入被深渊吞噬的城市。最多 3 人合作回收遗物、活着撤离，再经营古董店 BALUSHA，为下一次下潜做准备。",
     navAbout:"关于", navGameplay:"游戏玩法", navFeatures:"游戏玩法", navDivers:"潜者", navMedia:"截图", navRoadmap:"路线图", navNews:"新闻", navEvents:"活动", navWishlist:"添加到Steam愿望单",
     heroPresents:"",
     heroTagline:"下潜 / 探索 / 逃脱",
@@ -225,6 +233,18 @@ window.I18N = {
     if (LANGS.indexOf(lang) < 0) lang = "ko";
     var dict = window.I18N[lang];
     document.documentElement.setAttribute("lang", HTMLLANG[lang]);
+    document.title = dict.searchTitle;
+    var searchMeta = {
+      description: dict.searchDescription,
+      "og:title": dict.searchTitle,
+      "og:description": dict.searchDescription,
+      "og:locale": {en:"en_US",ko:"ko_KR",zh:"zh_CN",ja:"ja_JP"}[lang]
+    };
+    Object.keys(searchMeta).forEach(function (key) {
+      var attribute = key === "description" ? "name" : "property";
+      var tag = document.querySelector('meta[' + attribute + '="' + key + '"]');
+      if (tag) tag.content = searchMeta[key];
+    });
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       var v = dict[el.getAttribute("data-i18n")];
       if (v != null) el.innerHTML = v;
