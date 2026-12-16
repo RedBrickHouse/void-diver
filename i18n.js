@@ -229,7 +229,7 @@ window.I18N = {
 (function () {
   var LANGS = ["ko","zh","en","ja"];
   var HTMLLANG = { en:"en", ko:"ko", ja:"ja", zh:"zh-CN" };
-  function apply(lang) {
+  function apply(lang, updateUrl) {
     if (LANGS.indexOf(lang) < 0) lang = "ko";
     var dict = window.I18N[lang];
     document.documentElement.setAttribute("lang", HTMLLANG[lang]);
@@ -249,6 +249,8 @@ window.I18N = {
       var v = dict[el.getAttribute("data-i18n")];
       if (v != null) el.innerHTML = v;
     });
+    var recap = document.getElementById("gstarRecap");
+    if (recap) recap.search = "?l=" + { ko: "koreana", en: "english", ja: "japanese", zh: "schinese" }[lang];
     var lf = (lang === "zh") ? "logo-cn.png" : "logo.png";
     document.querySelectorAll("img.game-logo").forEach(function (im) {
       im.src = (im.getAttribute("data-logo") || "") + lf;
@@ -256,9 +258,45 @@ window.I18N = {
     document.querySelectorAll(".lang-btn").forEach(function (b) {
       b.classList.toggle("active", b.getAttribute("data-lang") === lang);
     });
+    document.querySelectorAll("[data-ja], [data-ja-alt], [data-ja-aria]").forEach(function (el) {
+      [["data-ja", "textContent"], ["data-ja-alt", "alt"], ["data-ja-aria", "aria-label"]].forEach(function (pair) {
+        if (!el.hasAttribute(pair[0])) return;
+        var prop = pair[1];
+        el._originalI18n = el._originalI18n || {};
+        if (!(prop in el._originalI18n)) el._originalI18n[prop] = prop === "textContent" ? el.textContent : el.getAttribute(prop);
+        var value = lang === "ja" ? el.getAttribute(pair[0]) : el._originalI18n[prop];
+        if (prop === "textContent") el.textContent = value;
+        else if (value === null) el.removeAttribute(prop);
+        else el.setAttribute(prop, value);
+      });
+    });
+    document.querySelectorAll(".lang-btn").forEach(function (b) {
+      b.setAttribute("aria-pressed", b.getAttribute("data-lang") === lang ? "true" : "false");
+    });
+    var artwork = document.querySelector('meta[property="og:image:alt"]');
+    if (artwork) {
+      if (!artwork.dataset.original) artwork.dataset.original = artwork.content;
+      artwork.content = lang === "ja" ? document.querySelector('meta[property="og:site_name"]').content + " 公式アートワーク" : artwork.dataset.original;
+    }
+    document.querySelectorAll('a[href^="https://store.steampowered.com/"]').forEach(function (a) {
+      var url = new URL(a.href);
+      url.searchParams.set("l", {ko:"koreana",en:"english",zh:"schinese",ja:"japanese"}[lang]);
+      a.href = url.href;
+    });
+    document.querySelectorAll('a[href^="https://redbrickhouse.gg/"]').forEach(function (a) {
+      var url = new URL(a.href);
+      url.pathname = {ko:"/",en:"/en/",zh:"/zh/",ja:"/ja/"}[lang];
+      url.searchParams.delete("lang");
+      a.href = url.href;
+    });
+    if (updateUrl) {
+      var url = new URL(location.href);
+      url.searchParams.set("lang", lang);
+      history.replaceState(null, "", url.pathname + url.search + url.hash);
+    }
     try { localStorage.setItem("vd_lang", lang); } catch (e) {}
   }
-  window.setLang = apply;
+  window.setLang = function (lang) { apply(lang, true); };
   function initial() {
     try {
       var q = new URLSearchParams(location.search).get("lang");
