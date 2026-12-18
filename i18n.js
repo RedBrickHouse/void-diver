@@ -28,18 +28,18 @@ window.I18N = {
     feat8Title:"Progression", feat8Desc:"Traits, crafting, salvaging and gear durability, tuned for a loop of losing and earning it back.",
     diversLabel:"The divers", diverRole:"Playable diver &middot; joined in the Raven update",
     diverBio1:"Raven, a silver-haired diver who fights with a pistol, joined in the April 2026 update.",
-    diverBio2:"The November 2026 CBT adds Ming, a new staff-wielding diver.",
+    diverBio2:"The November 2026 CBT introduced Ming, a new staff-wielding diver.",
     trailerLabel:"Trailer", trailerTitle:"Watch the trailer",
     eventsLabel:"Events", eventsTitle:"On-site Updates",
     evBitTitle:"BIC Festival 2026", evBitDesc:"Met players at our booth in Busan, August 14&ndash;16, 2026.",
-    evExpoTitle:"Tokyo Game Show 2026", evExpoDesc:"Exhibited at TGS in September 2026. Thank you for playing and sharing your feedback.",
+    evExpoTitle:"G-STAR 2026 recap", evExpoDesc:"<a id=\"gstarRecap\" href=\"https://store.steampowered.com/news/app/3438920/view/695404803470131206?l=english\" target=\"_blank\" rel=\"noopener\">Met players in Busan on November 19–22, 2026. With feedback from the show, the team is preparing for the January 20, 2027 full release.</a>",
     pressLabel:"Key art &amp; press &middot; roadmap published March 2026", pressTitle:"Key art &amp; press",
     controlsLabel:"How to play", controlsTitle:"Controls", controlsNote:"WASD to move, Space to dash, mouse to attack. Full gamepad support.",
     mediaLabel:"Screenshots", mediaTitle:"Screenshots", mediaTrailer:"See more on Steam &rarr;",
     roadLabel:"Roadmap", roadTitle:"Road to full release",
     road1When:"October 28, 2026", road1Title:"Public demo closed", road1List:"<li>Steam demo availability has ended</li><li>A return date has not been announced</li><li>Demo saves carry over to the full release</li>",
-    road2When:"November 2&ndash;16, 2026 (KST)", road2Title:"CBT &middot; Applications closed", road2List:"<li>Registration closed at the 1,000-player limit</li><li>Ming and Chapter 3 in the CBT; test ends November 16 at 23:59 KST</li>",
-    road3When:"January 2027", road3Title:"Full release planned", road3List:"<li>Full main story and new chapters</li><li>Character traits and expanded equipment</li><li>More BALUSHA management and lounge activities</li>",
+    road2When:"November 2&ndash;16, 2026 (KST)", road2Title:"CBT concluded", road2List:"<li>Ended November 16, 2026 at 23:59 KST</li><li>CBT saves do not carry over to the demo or full release</li>",
+    road3When:"<a href=\"https://store.steampowered.com/news/app/3438920/view/695404169725477830?l=english\" target=\"_blank\" rel=\"noopener\">January 20, 2027</a>", road3Title:"Full release planned", road3List:"<li>Full main story and new chapters</li><li>Character traits and expanded equipment</li><li>More BALUSHA management and lounge activities</li>",
     newsLabel:"News", newsTitle:"Latest news",
     news1Tag:"Demo", news1Title:"Updated demo for Next Fest", news1Body:"The new build adds shop management, the zone anomaly system, new bosses and official gamepad support. Playable from June 12, ahead of Steam Next Fest (June 15&ndash;22).", news1Link:"View on Steam &rarr;",
     news2Tag:"Events", news2Title:"At BitSummit PUNCH 2026", news2Body:"VOID DIVER is showing at a booth in Kyoto and joins as an official sponsor of the INDIE Live Expo special broadcast.", news2Link:"Follow on Discord &rarr;",
@@ -88,14 +88,14 @@ window.I18N = {
     trailerLabel:"트레일러", trailerTitle:"트레일러",
     eventsLabel:"행사", eventsTitle:"현장 소식",
     evBitTitle:"BIC Festival 2026", evBitDesc:"2026년 8월 14~16일, 부산 BIC 현장 부스에서 플레이어들을 만났습니다.",
-    evExpoTitle:"Tokyo Game Show 2026", evExpoDesc:"2026년 9월 TGS에 참가했습니다. 현장에서 플레이하고 의견을 남겨주신 분들께 감사드립니다.",
+    evExpoTitle:"G-STAR 2026 후기", evExpoDesc:"<a id=\"gstarRecap\" href=\"https://store.steampowered.com/news/app/3438920/view/695404803470131206?l=koreana\" target=\"_blank\" rel=\"noopener\">2026년 11월 19~22일 부산에서 플레이어들을 만났습니다. 현장 피드백을 바탕으로 2027년 1월 20일 정식 출시를 준비합니다.</a>",
     pressLabel:"키아트·프레스 자료 · 로드맵은 2026년 3월 발표 자료", pressTitle:"키 아트 &amp; 프레스",
     controlsLabel:"조작법", controlsTitle:"조작 가이드", controlsNote:"이동은 WASD, 대시는 Space, 공격은 마우스. 게임패드도 정식 지원합니다.",
     mediaLabel:"스크린샷", mediaTitle:"스크린샷", mediaTrailer:"Steam에서 더 보기 &rarr;",
     roadLabel:"로드맵", roadTitle:"정식 출시까지",
     road1When:"2026년 10월 28일", road1Title:"공개 데모 종료", road1List:"<li>Steam 공개 데모 제공 종료</li><li>재개 일정 미정</li><li>데모 저장 데이터는 정식 버전으로 이월</li>",
-    road2When:"2026년 11월 2~16일 (KST)", road2Title:"CBT 진행 · 신청 마감", road2List:"<li>참가 정원 1,000명 도달로 신청 마감</li><li>CBT에 Ming·챕터 3 추가, 11월 16일 23:59 KST 종료</li>",
-    road3When:"2027년 1월", road3Title:"정식 출시 예정", road3List:"<li>메인 스토리 완결과 새 챕터</li><li>캐릭터별 특성과 장비 확장</li><li>발루샤 경영·라운지 콘텐츠 확장</li>",
+    road2When:"2026년 11월 2~16일 (KST)", road2Title:"CBT 종료", road2List:"<li>2026년 11월 16일 23:59 KST 종료</li><li>CBT 저장 데이터는 데모·정식 버전으로 이월되지 않습니다</li>",
+    road3When:"<a href=\"https://store.steampowered.com/news/app/3438920/view/695404169725477830?l=koreana\" target=\"_blank\" rel=\"noopener\">2027년 1월 20일</a>", road3Title:"정식 출시 예정", road3List:"<li>메인 스토리 완결과 새 챕터</li><li>캐릭터별 특성과 장비 확장</li><li>발루샤 경영·라운지 콘텐츠 확장</li>",
     newsLabel:"소식", newsTitle:"최신 소식",
     news1Tag:"데모", news1Title:"넥스트 페스트 업데이트 데모", news1Body:"새 빌드에는 상점 경영, 존 이상현상 시스템, 신규 보스, 게임패드 정식 지원이 담겼습니다. Steam 넥스트 페스트(6월 15~22일)에 앞서 6월 12일부터 플레이할 수 있습니다.", news1Link:"Steam에서 보기 &rarr;",
     news2Tag:"행사", news2Title:"BitSummit PUNCH 2026 출전", news2Body:"교토 부스에서 VOID DIVER를 선보이고, INDIE Live Expo 스페셜 방송에 공식 스폰서로 함께합니다.", news2Link:"디스코드에서 보기 &rarr;",
@@ -144,14 +144,14 @@ window.I18N = {
     trailerLabel:"トレーラー", trailerTitle:"トレーラー",
     eventsLabel:"イベント", eventsTitle:"現地レポート",
     evBitTitle:"BIC Festival 2026", evBitDesc:"2026年8月14〜16日、釜山BICのブースで皆さんにプレイしていただきました。",
-    evExpoTitle:"Tokyo Game Show 2026", evExpoDesc:"2026年9月のTGSに出展しました。試遊とフィードバックをありがとうございました。",
+    evExpoTitle:"G-STAR 2026 出展レポート", evExpoDesc:"<a id=\"gstarRecap\" href=\"https://store.steampowered.com/news/app/3438920/view/695404803470131206?l=japanese\" target=\"_blank\" rel=\"noopener\">2026年11月19日〜22日、釜山でプレイヤーの皆さんと交流しました。会場の声を受け、2027年1月20日の正式発売に向けて準備を進めています。</a>",
     pressLabel:"キーアート・プレス資料 · ロードマップは2026年3月発表", pressTitle:"キーアート &amp; プレス",
     controlsLabel:"操作方法", controlsTitle:"操作ガイド", controlsNote:"移動はWASD、ダッシュはSpace、攻撃はマウス。ゲームパッドにも正式対応。",
     mediaLabel:"スクリーンショット", mediaTitle:"スクリーンショット", mediaTrailer:"Steamでさらに見る &rarr;",
     roadLabel:"ロードマップ", roadTitle:"正式リリースに向けて",
     road1When:"2026年10月28日", road1Title:"公開体験版の提供終了", road1List:"<li>Steam体験版の提供を終了</li><li>再開時期は未定</li><li>体験版のセーブデータは製品版へ引き継ぎ可能</li>",
-    road2When:"2026年11月2〜16日（KST）", road2Title:"CBT実施中・応募終了", road2List:"<li>定員1,000人に達したため応募受付終了</li><li>CBTにMingと第3章を追加。11月16日23:59 KST終了</li>",
-    road3When:"2027年1月", road3Title:"正式リリース予定", road3List:"<li>メインストーリー完結と新チャプター</li><li>キャラクター固有特性と装備の拡充</li><li>BALUSHAの経営・ラウンジコンテンツ拡充</li>",
+    road2When:"2026年11月2〜16日（KST）", road2Title:"CBT終了", road2List:"<li>2026年11月16日23:59 KSTに終了</li><li>CBTのセーブデータは体験版・製品版に引き継がれません</li>",
+    road3When:"<a href=\"https://store.steampowered.com/news/app/3438920/view/695404169725477830?l=japanese\" target=\"_blank\" rel=\"noopener\">2027年1月20日</a>", road3Title:"正式リリース予定", road3List:"<li>メインストーリー完結と新チャプター</li><li>キャラクター固有特性と装備の拡充</li><li>BALUSHAの経営・ラウンジコンテンツ拡充</li>",
     newsLabel:"ニュース", newsTitle:"最新ニュース",
     news1Tag:"体験版", news1Title:"Next Fest向けの更新版体験版", news1Body:"新ビルドには店舗経営、ゾーン異常現象システム、新ボス、公式ゲームパッド対応を収録。Steam Next Fest（6月15〜22日）に先立ち、6月12日からプレイできます。", news1Link:"Steamで見る &rarr;",
     news2Tag:"イベント", news2Title:"BitSummit PUNCH 2026に出展", news2Body:"京都のブースで『VOID DIVER』を出展し、INDIE Live Expoスペシャル放送に公式スポンサーとして参加します。", news2Link:"Discordで見る &rarr;",
@@ -200,14 +200,14 @@ window.I18N = {
     trailerLabel:"预告", trailerTitle:"预告片",
     eventsLabel:"活动", eventsTitle:"现场报道",
     evBitTitle:"BIC Festival 2026", evBitDesc:"2026年8月14–16日，在釜山BIC展位与玩家见面。",
-    evExpoTitle:"Tokyo Game Show 2026", evExpoDesc:"已参加2026年9月的TGS。感谢到场试玩并提供反馈的各位玩家。",
+    evExpoTitle:"G-STAR 2026 回顾", evExpoDesc:"<a id=\"gstarRecap\" href=\"https://store.steampowered.com/news/app/3438920/view/695404803470131206?l=schinese\" target=\"_blank\" rel=\"noopener\">2026年11月19日至22日在釜山与玩家见面。团队结合现场反馈，为2027年1月20日正式发售做准备。</a>",
     pressLabel:"主视觉与媒体资料 · 路线图发布于2026年3月", pressTitle:"主视觉 &amp; 媒体",
     controlsLabel:"操作方式", controlsTitle:"操作指南", controlsNote:"WASD 移动，Space 冲刺，鼠标攻击，并完整支持手柄。",
     mediaLabel:"截图", mediaTitle:"截图", mediaTrailer:"在Steam查看更多 &rarr;",
     roadLabel:"路线图", roadTitle:"正式发售前的计划",
     road1When:"2026年10月28日", road1Title:"公开试玩已结束", road1List:"<li>Steam公开试玩已停止提供</li><li>重新开放时间尚未确定</li><li>试玩存档可继承至正式版</li>",
-    road2When:"2026年11月2–16日（KST）", road2Title:"CBT进行中 · 报名已满", road2List:"<li>报名已达1,000人上限，现已关闭</li><li>CBT新增Ming与第三章；11月16日23:59 KST结束</li>",
-    road3When:"2027年1月", road3Title:"计划正式发售", road3List:"<li>完整主线故事与新章节</li><li>角色专属特性与更多装备</li><li>扩充BALUSHA经营与休息室玩法</li>",
+    road2When:"2026年11月2–16日（KST）", road2Title:"CBT 已结束", road2List:"<li>已于2026年11月16日23:59 KST结束</li><li>CBT存档不会继承至试玩版或正式版</li>",
+    road3When:"<a href=\"https://store.steampowered.com/news/app/3438920/view/695404169725477830?l=schinese\" target=\"_blank\" rel=\"noopener\">2027年1月20日</a>", road3Title:"计划正式发售", road3List:"<li>完整主线故事与新章节</li><li>角色专属特性与更多装备</li><li>扩充BALUSHA经营与休息室玩法</li>",
     newsLabel:"新闻", newsTitle:"最新新闻",
     news1Tag:"试玩", news1Title:"面向新品节的更新版试玩", news1Body:"新版本收录了店铺经营、区域异常系统、新 Boss 与官方手柄支持。Steam 新品节（6月15–22日）开始前，6月12日起即可游玩。", news1Link:"在Steam查看 &rarr;",
     news2Tag:"活动", news2Title:"出展 BitSummit PUNCH 2026", news2Body:"在京都展位展出《VOID DIVER》，并担任 INDIE Live Expo 特别直播的官方赞助商。", news2Link:"在Discord查看 &rarr;",
@@ -286,7 +286,8 @@ window.I18N = {
     document.querySelectorAll('a[href^="https://redbrickhouse.gg/"]').forEach(function (a) {
       var url = new URL(a.href);
       url.pathname = {ko:"/",en:"/en/",zh:"/zh/",ja:"/ja/"}[lang];
-      url.searchParams.delete("lang");
+      if (lang === "ko") url.searchParams.set("lang", "ko");
+      else url.searchParams.delete("lang");
       a.href = url.href;
     });
     if (updateUrl) {
@@ -305,6 +306,7 @@ window.I18N = {
     var l = null;
     try { l = localStorage.getItem("vd_lang"); } catch (e) {}
     if (l && LANGS.indexOf(l) >= 0) return l;
+    if (/^ja(?:-|$)/i.test(navigator.language || "")) return "ja";
     return "en";
   }
   if (document.readyState !== "loading") apply(initial());
