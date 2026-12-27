@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>보이드 다이버 | VOID DIVER 공식 홈페이지</title>
+<meta name="description" content="최대 3명이 함께 플레이하는 2.5D 익스트랙션 액션 RPG입니다. 심연에서 회수한 유물을 골동품점 발루샤에서 팔아 다음 탐사를 준비합니다.">
+<meta name="robots" content="index, follow">
+<meta name="googlebot" content="index, follow">
+<link rel="canonical" href="https://voiddiver.net/ko/">
+<link rel="alternate" hreflang="ko" href="https://voiddiver.net/ko/">
+<link rel="alternate" hreflang="en" href="https://voiddiver.net/">
+<link rel="alternate" hreflang="zh-Hans" href="https://voiddiver.net/zh/">
+<link rel="alternate" hreflang="ja" href="https://voiddiver.net/ja/">
+<link rel="alternate" hreflang="x-default" href="https://voiddiver.net/">
+<meta name="theme-color" content="#05070a">
+<meta property="og:title" content="보이드 다이버 | VOID DIVER 공식 홈페이지">
+<meta property="og:description" content="최대 3명이 함께 플레이하는 2.5D 익스트랙션 액션 RPG입니다. 심연에서 회수한 유물을 골동품점 발루샤에서 팔아 다음 탐사를 준비합니다.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://voiddiver.net/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://voiddiver.net/ko/">
+<meta property="og:site_name" content="VOID DIVER">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://voiddiver.net/img/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=20261227-intl">
+<script src="/i18n.js?v=20261227-intl"></script>
+<script src="/i18n3.js?v=20261218-refresh"></script>
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="VOID DIVER 공식 이미지">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 64x64 128x128 256x256" type="image/x-icon">
+<link rel="icon" href="/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/img/favicon-96.png" sizes="96x96" type="image/png">
+<link rel="icon" href="/img/favicon-192.png" sizes="192x192" type="image/png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "VOID DIVER",
+  "alternateName": [
+    "보이드 다이버",
+    "VOID DIVER: Escape from the Abyss",
+    "虚空潜者：逃出深渊",
+    "ボイドダイバー：アビスからの脱出"
+  ],
+  "url": "https://voiddiver.net/",
+  "description": "최대 3명이 함께 플레이하는 2.5D 익스트랙션 액션 RPG입니다. 심연에서 회수한 유물을 골동품점 발루샤에서 팔아 다음 탐사를 준비합니다.",
+  "inLanguage": "ko"
+}
+</script>
+<meta name="twitter:title" content="보이드 다이버 | VOID DIVER 공식 홈페이지">
+<meta name="twitter:description" content="최대 3명이 함께 플레이하는 2.5D 익스트랙션 액션 RPG입니다. 심연에서 회수한 유물을 골동품점 발루샤에서 팔아 다음 탐사를 준비합니다.">
+<meta name="twitter:image:alt" content="VOID DIVER 공식 이미지">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<aside class="sonar" id="sonar" aria-hidden="true">
+  <span class="sonar-label" data-ja="深度">DEPTH</span>
+  <div class="sonar-track" id="sonarTrack">
+    <span class="sonar-fill" id="sonarFill"></span>
+    <span class="sonar-bob" id="sonarBob"></span>
+  </div>
+  <div class="sonar-read"><b id="sonarNum">0</b><i>m</i></div>
+</aside>
+<div class="vignette" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="VOID DIVER"><img src="/img/logo.png" alt="VOID DIVER" class="brand-logo game-logo" data-logo="/img/"></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#loop" data-i18n="v3TwoLabel">지상과 심연</a>
+      <a href="#gameplay" data-i18n="navGameplay">게임플레이</a>
+      <a href="#divers" data-i18n="navDivers">다이버</a>
+      <a href="#media" data-i18n="navMedia">스크린샷</a>
+      <a href="#roadmap" data-i18n="navRoadmap">로드맵</a>
+      <div class="lang-switch" role="group" aria-label="Language" data-ja-aria="言語">
+        <a class="lang-btn active" data-lang="ko" aria-label="한국어" aria-current="page" href="/ko/" hreflang="ko" lang="ko">KR</a>
+        <a class="lang-btn" data-lang="en" aria-label="English" aria-current="false" href="/" hreflang="en" lang="en">EN</a>
+        <a class="lang-btn" data-lang="zh" aria-label="中文" aria-current="false" href="/zh/" hreflang="zh-Hans" lang="zh-Hans">CN</a>
+        <a class="lang-btn" data-lang="ja" aria-label="日本語" aria-current="false" href="/ja/" hreflang="ja" lang="ja">JP</a>
+      </div>
+      <a class="nav-cta" href="https://store.steampowered.com/app/3438920/?l=koreana" target="_blank" rel="noopener" data-i18n="navWishlist">Steam 위시리스트</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" data-ja-aria="メニュー" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <video class="hero-media" id="heroMedia" autoplay muted loop playsinline poster="/img/keyart.jpg" preload="metadata"><source src="/media/hero.mp4" type="video/mp4"></video>
+  <div class="hero-veil"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-inner">
+    <img src="/img/logo.png" alt="VOID DIVER — Escape from the Abyss" class="hero-logo game-logo" data-logo="/img/">
+    <p class="hero-tagline" data-i18n="heroTagline">다이브 / 탐사 / 탈출</p>
+    <p class="hero-sub" data-i18n="heroSub">2.5D 픽셀 아트 협동 익스트랙션 액션 RPG<br>골동품점 <strong>발루샤</strong>의 점장이 되어 다이버를 심연으로 내려보내고<br>던전에 잠든 유물을 회수해서 무사히 탈출하세요!</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="https://store.steampowered.com/app/3438920/?l=koreana" target="_blank" rel="noopener" data-i18n="heroWishlist">Steam 위시리스트</a>
+      <a class="btn btn-ghost" href="#trailer" data-i18n="heroTrailer">트레일러 보기</a>
+      <a class="btn btn-ghost" href="https://discord.gg/voiddiver" target="_blank" rel="noopener" data-i18n="heroDiscord">디스코드 참여</a>
+    </div>
+  </div>
+  <a class="hero-scroll" href="#loop" data-i18n="v3HeroScroll">심연으로</a>
+</section>
+
+<!-- DIPTYCH: two worlds -->
+<section id="loop">
+  <div class="wrap diptych-head reveal">
+    <p class="kicker" data-i18n="v3TwoLabel">지상과 심연</p>
+    <h2 data-i18n="v3TwoTitle">두 세계가 맞물린다</h2>
+    <p class="lead" data-i18n="v3TwoSub">지상에서는 상점을 운영하고, 발밑의 심연으로는 다이버를 내려보냅니다. 서로가 서로를 지탱합니다.</p>
+  </div>
+  <div class="diptych">
+    <div class="dip shop">
+      <video src="/media/clip-shop.mp4" poster="/img/shot-5.jpg" autoplay muted loop playsinline preload="none"></video>
+      <div class="dip-veil"></div>
+      <div class="dip-body">
+        <p class="dip-kicker" data-i18n="v3ShopKicker">지상</p>
+        <h3 data-i18n="v3ShopTitle">골동품점</h3>
+        <p data-i18n="v3ShopDesc">발루샤는 지상에 있습니다. 유물을 진열하고, 점원을 고용하고, VIP 손님과 협상하세요. 판매 수익으로 다음 다이브를 준비합니다.</p>
+      </div>
+    </div>
+    <div class="dip abyss">
+      <video src="/media/clip-extraction.mp4" poster="/img/shot-1.jpg" autoplay muted loop playsinline preload="none"></video>
+      <div class="dip-veil"></div>
+      <div class="dip-body">
+        <p class="dip-kicker" data-i18n="v3AbyssKicker">심연</p>
+        <h3 data-i18n="v3AbyssTitle">다이브</h3>
+        <p data-i18n="v3AbyssDesc">그 아래에는 심연이 기다립니다. 들어갈 때마다 구조가 달라지는 던전에 다이버를 보내, 괴물과 함정을 돌파하고 유물을 회수해 무사히 탈출하세요.</p>
+      </div>
+    </div>
+    <div class="dip-divider" aria-hidden="true"><span>↕</span></div>
+  </div>
+</section>
+
+<!-- PILLARS -->
+<section class="section" id="gameplay">
+  <div class="wrap">
+    <header class="section-head reveal">
+      <p class="kicker" data-i18n="v2GameplayLabel">게임플레이</p>
+      <h2 data-i18n="featTitle">핵심 플레이</h2>
+    </header>
+    <div class="pillar reveal">
+      <figure class="pillar-art"><video src="/media/clip-coop.mp4" poster="/img/shot-11.jpg" autoplay muted loop playsinline preload="none"></video></figure>
+      <div class="pillar-copy"><p class="pillar-num">01</p><h3 data-i18n="feat1Title">3인 협동</h3><p data-i18n="feat1Desc">최대 3인이 한 팀으로 던전을 공략하는 순수 협동(PvE) 게임입니다.</p></div>
+    </div>
+    <div class="pillar reveal">
+      <figure class="pillar-art"><video src="/media/clip-dungeon.mp4" poster="/img/shot-1.jpg" autoplay muted loop playsinline preload="none"></video></figure>
+      <div class="pillar-copy"><p class="pillar-num">02</p><h3 data-i18n="feat3Title">매번 달라지는 던전</h3><p data-i18n="feat3Desc">던전 구조는 들어갈 때마다 달라집니다. 외워 둔 길과 공략은 통하지 않습니다.</p></div>
+    </div>
+    <div class="pillar reveal">
+      <figure class="pillar-art"><video src="/media/clip-darkyoung.mp4" poster="/img/shot-7.jpg" autoplay muted loop playsinline preload="none"></video></figure>
+      <div class="pillar-copy"><p class="pillar-num">03</p><h3 data-i18n="feat7Title">존 이상현상</h3><p data-i18n="feat7Desc">날씨처럼 수시로 발생하는 이상현상이 던전의 변수를 만듭니다. 다이버와 몬스터 모두에게 적용됩니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- THREATS -->
+<section class="section threats">
+  <div class="wrap">
+    <header class="section-head reveal">
+      <p class="kicker" data-i18n="v3ThreatLabel">던전의 위협</p>
+      <h2 data-i18n="v3ThreatTitle">심연의 몬스터들</h2>
+      <p class="lead" data-i18n="v3ThreatDesc">보물상자로 위장한 미믹, 강력한 엘리트 몬스터, 그리고 독특한 패턴을 가진 보스들이 심연 곳곳에서 당신을 기다립니다.</p>
+    </header>
+    <div class="threat-grid reveal">
+      <figure class="threat"><video src="/media/clip-scythe.mp4" poster="/img/shot-3.jpg" autoplay muted loop playsinline preload="none"></video><figcaption data-i18n="hl5">소울 콜렉터</figcaption></figure>
+      <figure class="threat"><video src="/media/clip-hatman.mp4" poster="/img/shot-4.jpg" autoplay muted loop playsinline preload="none"></video><figcaption data-i18n="hl3">엘리트 몬스터</figcaption></figure>
+      <figure class="threat"><video src="/media/clip-boss.mp4" poster="/img/shot-9.jpg" autoplay muted loop playsinline preload="none"></video><figcaption data-i18n="hl4">보스전</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- DIVERS -->
+<section class="section divers" id="divers">
+  <div class="wrap divers-grid">
+    <figure class="diver-art reveal"><img src="/img/raven.png" alt="Raven, a playable diver" data-ja-alt="プレイアブルダイバーのRaven" loading="lazy"></figure>
+    <div class="divers-copy reveal">
+      <p class="kicker" data-i18n="diversLabel">다이버</p>
+      <h2>Raven</h2>
+      <p class="diver-role" data-i18n="diverRole">플레이어블 다이버 · 레이븐 업데이트로 합류</p>
+      <p data-i18n="diverBio1">은빛 머리카락과 권총을 사용하는 레이븐은 2026년 4월 업데이트에 합류한 다이버입니다.</p>
+      <p class="muted" data-i18n="diverBio2">2026년 11월 CBT에는 봉을 사용하는 신규 다이버 Ming이 추가됐습니다.</p>
+      <div class="diver-clip"><video src="/media/clip-raven.mp4" poster="/img/shot-9.jpg" autoplay muted loop playsinline preload="none"></video></div>
+    </div>
+  </div>
+</section>
+
+<!-- VOICES -->
+<section class="section voices" id="voices">
+  <div class="wrap">
+    <header class="section-head reveal">
+      <p class="kicker" data-i18n="vcKicker">다이버들의 한마디</p>
+      <h2 data-i18n="vcTitle">데모를 플레이한 다이버들</h2>
+      <p class="lead" data-i18n="vcLead">데모를 플레이한 분들이 남긴 후기입니다.</p>
+    </header>
+  </div>
+  <div class="voices-rail" id="voicesRail">
+    <article class="vcard"><span class="vc-emoji" aria-hidden="true">🔥</span><p class="vc-quote" data-i18n="vc1">친구 셋이서 끝까지 내려가는 손맛이 미쳤어요. 한 판이 한 판으로 안 끝납니다.</p><div class="vc-foot"><span class="vc-who"><b class="vc-name" data-i18n="vc1n">Volt</b></span><span class="vc-date">2026.06</span></div></article>
+    <article class="vcard"><span class="vc-emoji" aria-hidden="true">💀</span><p class="vc-quote" data-i18n="vc2">상자인 줄 알고 손 댔다가 미믹한테 당했네요. 그 뒤로 모든 상자를 의심합니다.</p><div class="vc-foot"><span class="vc-who"><b class="vc-name" data-i18n="vc2n">naptime</b></span><span class="vc-date">2026.04</span></div></article>
+    <article class="vcard"><span class="vc-emoji" aria-hidden="true">🗺️</span><p class="vc-quote" data-i18n="vc3">던전이 매번 바뀌니까 외운 길이 통하질 않아요. 매 다이브가 새 판처럼 긴장됩니다.</p><div class="vc-foot"><span class="vc-who"><b class="vc-name" data-i18n="vc3n">Mara99</b></span><span class="vc-date">2026.05</span></div></article>
+    <article class="vcard"><span class="vc-emoji" aria-hidden="true">🏪</span><p class="vc-quote" data-i18n="vc4">내려가는 것도 좋지만 지상에서 가게 꾸리는 재미가 의외로 큽니다. 두 게임을 한 번에.</p><div class="vc-foot"><span class="vc-who"><b class="vc-name" data-i18n="vc4n">tincan</b></span><span class="vc-date">2026.06</span></div></article>
+    <article class="vcard"><span class="vc-emoji" aria-hidden="true">⚔️</span><p class="vc-quote" data-i18n="vc5">보스가 죽을 때마다 전장을 새로 짜요. 마지막 페이즈 버텨내고 유물 들었을 때 짜릿했습니다.</p><div class="vc-foot"><span class="vc-who"><b class="vc-name" data-i18n="vc5n">Jonas_K</b></span><span class="vc-date">2026.04</span></div></article>
+  </div>
+</section>
+
+<!-- TRAILER -->
+<section class="section" id="trailer">
+  <div class="wrap">
+    <header class="section-head reveal"><p class="kicker" data-i18n="trailerLabel">트레일러</p><h2 data-i18n="trailerTitle">트레일러</h2></header>
+    <div class="trailer-frame reveal"><video src="/media/trailer.mp4" poster="/img/keyart.jpg" controls preload="none" playsinline></video></div>
+  </div>
+</section>
+
+<!-- MEDIA -->
+<section class="section" id="media">
+  <div class="wrap">
+    <header class="section-head reveal">
+      <p class="kicker" data-i18n="mediaLabel">스크린샷</p>
+      <h2 data-i18n="mediaTitle">스크린샷</h2>
+      <a class="head-link" href="https://store.steampowered.com/app/3438920/?l=koreana" target="_blank" rel="noopener" data-i18n="mediaTrailer">Steam에서 더 보기 →</a>
+    </header>
+    <div class="gallery" id="gallery">
+      <button class="shot" data-full="/img/shot-1.jpg"><img src="/img/shot-1.jpg" alt="Diving an abyssal dungeon" data-ja-alt="深淵のダンジョンへ潜行" loading="lazy"></button>
+      <button class="shot" data-full="/img/shot-3.jpg"><img src="/img/shot-3.jpg" alt="Facing the Soul Collector" data-ja-alt="ソウルコレクターとの対決" loading="lazy"></button>
+      <button class="shot" data-full="/img/shot-4.jpg"><img src="/img/shot-4.jpg" alt="An elite encounter" data-ja-alt="エリートモンスターとの遭遇" loading="lazy"></button>
+      <button class="shot" data-full="/img/shot-7.jpg"><img src="/img/shot-7.jpg" alt="Boss battle" data-ja-alt="ボス戦" loading="lazy"></button>
+      <button class="shot" data-full="/img/shot-10.jpg"><img src="/img/shot-10.jpg" alt="A blood-ringed boss arena" data-ja-alt="血の輪に囲まれたボスの闘技場" loading="lazy"></button>
+      <button class="shot" data-full="/img/shot-9.jpg"><img src="/img/shot-9.jpg" alt="Eldritch confrontation" data-ja-alt="異形の怪物との対決" loading="lazy"></button>
+      <button class="shot" data-full="/img/shot-11.jpg"><img src="/img/shot-11.jpg" alt="Co-op against a field boss" data-ja-alt="仲間とフィールドボスに挑む" loading="lazy"></button>
+      <button class="shot" data-full="/img/shot-2.jpg"><img src="/img/shot-2.jpg" alt="Preparing a diver" data-ja-alt="ダイバーの準備" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS + PRESS -->
+<section class="section" id="events">
+  <div class="wrap">
+    <header class="section-head reveal"><p class="kicker" data-i18n="eventsLabel">행사</p><h2 data-i18n="eventsTitle">현장 소식</h2></header>
+    <div class="events-grid">
+      <article class="event-card reveal"><h3 data-i18n="evBitTitle">BIC Festival 2026</h3><p data-i18n="evBitDesc">2026년 8월 14~16일, 부산 BIC 현장 부스에서 플레이어들을 만났습니다.</p></article>
+      <article class="event-card reveal"><h3 data-i18n="evExpoTitle">G-STAR 2026 후기</h3><p data-i18n="evExpoDesc"><a id="gstarRecap" href="https://store.steampowered.com/news/app/3438920/view/695404803470131206?l=koreana" target="_blank" rel="noopener">2026년 11월 19~22일 부산에서 플레이어들을 만났습니다. 현장 피드백을 바탕으로 2027년 1월 20일 정식 출시를 준비합니다.</a></p></article>
+    </div>
+    <p class="press-label reveal" data-i18n="pressLabel">키아트·프레스 자료 · 로드맵은 2026년 3월 발표 자료</p>
+    <div class="press-strip reveal">
+      <button class="shot" data-full="/img/pax-keyart.jpg"><img src="/img/pax-keyart.jpg" alt="PAX key art" data-ja-alt="PAXキービジュアル" loading="lazy"></button>
+      <button class="shot" data-full="/img/poster-bitsummit.jpg"><img src="/img/poster-bitsummit.jpg" alt="BitSummit 2026 poster" data-ja-alt="BitSummit 2026のポスター" loading="lazy"></button>
+      <button class="shot" data-full="/img/ad-japan.jpg"><img src="/img/ad-japan.jpg" alt="Japan advertisement" data-ja-alt="日本向け広告" loading="lazy"></button>
+      <button class="shot" data-full="/img/roadmap.jpg"><img src="/img/roadmap.jpg" alt="Historical roadmap published in March 2026" data-ja-alt="2026年3月公開の過去のロードマップ" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section class="section" id="roadmap">
+  <div class="wrap">
+    <header class="section-head reveal"><p class="kicker" data-i18n="roadLabel">로드맵</p><h2 data-i18n="roadTitle">정식 출시까지</h2></header>
+    <div class="road-grid">
+      <article class="road done reveal"><p class="road-when" data-i18n="road1When">2026년 10월 28일</p><h3 data-i18n="road1Title">공개 데모 종료</h3><ul data-i18n="road1List"><li>Steam 공개 데모 제공 종료</li><li>재개 일정 미정</li><li>데모 저장 데이터는 정식 버전으로 이월</li></ul></article>
+      <article class="road next reveal"><p class="road-when" data-i18n="road2When">2026년 11월 2~16일 (KST)</p><h3><span data-nosnippet data-i18n="road2Title">CBT 종료</span></h3><ul data-i18n="road2List"><li>2026년 11월 16일 23:59 KST 종료</li><li>CBT 저장 데이터는 데모·정식 버전으로 이월되지 않습니다</li></ul></article>
+      <article class="road next reveal"><p class="road-when" data-i18n="road3When"><a href="https://store.steampowered.com/news/app/3438920/view/695404169725477830?l=koreana" target="_blank" rel="noopener">2027년 1월 20일</a></p><h3 data-i18n="road3Title">정식 출시 예정</h3><ul data-i18n="road3List"><li>메인 스토리 완결과 새 챕터</li><li>캐릭터별 특성과 장비 확장</li><li>발루샤 경영·라운지 콘텐츠 확장</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<!-- COMMUNITY -->
+<section class="community" id="join">
+  <div class="community-bg" style="background-image:url('/img/capsule.jpg')"></div>
+  <div class="community-veil"></div>
+  <div class="wrap community-inner reveal">
+    <p class="kicker" data-i18n="communityLabel">커뮤니티</p>
+    <h2 data-i18n="v2CommunityTitle">함께 내려가요</h2>
+    <p data-i18n="v2CommunitySub">VOID DIVER를 Steam 위시리스트에 담고, 공식 디스코드에서 끝까지 함께해 주세요.</p>
+    <img class="community-emotes" src="/img/emotes.jpg" alt="In-game emotes" data-ja-alt="ゲーム内のエモート" loading="lazy">
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="https://store.steampowered.com/app/3438920/?l=koreana" target="_blank" rel="noopener" data-i18n="heroWishlist">Steam 위시리스트</a>
+      <a class="btn btn-ghost" href="https://discord.gg/voiddiver" target="_blank" rel="noopener" data-i18n="heroDiscord">디스코드 참여</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="foot">
+  <div class="wrap partners"><a class="partner" href="https://redbrickhouse.gg/" target="_blank" rel="noopener"><img class="p-logo" src="/img/rbh-logo.svg" alt="RED BRICK HOUSE" width="228" height="66"></a><span class="p-sep" aria-hidden="true"></span><div class="partner"><img class="p-dev-logo" src="/img/nemo-logo.png" alt="Studio Nemo" loading="lazy"></div></div>
+  <div class="wrap foot-inner">
+    <nav class="foot-links">
+      <a href="https://store.steampowered.com/app/3438920/?l=koreana" target="_blank" rel="noopener">Steam</a>
+      <a href="https://discord.gg/voiddiver" target="_blank" rel="noopener">Discord</a>
+      <a href="https://www.youtube.com/@VoidDiverOfficial" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://x.com/studionemo_de" target="_blank" rel="noopener">X</a>
+    </nav>
+  </div>
+  <div class="wrap foot-fine"><p data-i18n="footFine">VOID DIVER 및 모든 아트워크·캐릭터·상표는 Nemo Studio / LoadComplete의 자산입니다.</p></div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lb-close" id="lbClose" aria-label="Close" data-ja-aria="閉じる">&times;</button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous" data-ja-aria="前の画像">&lsaquo;</button>
+  <img id="lbImg" alt="">
+  <button class="lb-nav lb-next" id="lbNext" aria-label="Next" data-ja-aria="次の画像">&rsaquo;</button>
+</div>
+
+<script src="/v3.js"></script>
+</body>
+</html>

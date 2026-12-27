@@ -2,7 +2,7 @@
 window.I18N = {
   en: {
     searchTitle: "VOID DIVER: Escape from the Abyss | Official Website",
-    searchDescription: "Dive into a city swallowed by the Abyss in this 2.5D pixel art action RPG. Recover relics, escape with up to 3 players, and run the BALUSHA antique shop.",
+    searchDescription: "Up to three players explore the Abyss in this 2.5D extraction action RPG. At the antique shop BALUSHA, they sell recovered relics to fund their next dive.",
     navAbout:"About", navGameplay:"Gameplay", navFeatures:"Gameplay", navDivers:"Divers", navMedia:"Media", navRoadmap:"Roadmap", navNews:"News", navEvents:"Events", navWishlist:"Wishlist on Steam",
     heroPresents:"",
     heroTagline:"Dive / Explore / Escape",
@@ -58,7 +58,7 @@ window.I18N = {
   },
   ko: {
     searchTitle: "보이드 다이버 | VOID DIVER 공식 홈페이지",
-    searchDescription: "보이드 다이버는 심연에 잠식된 도시를 탐험하는 2.5D 픽셀 아트 액션 RPG입니다. 최대 3명이 함께 유물을 회수해 탈출하고, 골동품점 BALUSHA를 운영하세요.",
+    searchDescription: "최대 3명이 함께 플레이하는 2.5D 익스트랙션 액션 RPG입니다. 심연에서 회수한 유물을 골동품점 발루샤에서 팔아 다음 탐사를 준비합니다.",
     navAbout:"소개", navGameplay:"게임플레이", navFeatures:"게임플레이", navDivers:"다이버", navMedia:"스크린샷", navRoadmap:"로드맵", navNews:"소식", navEvents:"행사", navWishlist:"Steam 위시리스트",
     heroPresents:"",
     heroTagline:"다이브 / 탐사 / 탈출",
@@ -114,7 +114,7 @@ window.I18N = {
   },
   ja: {
     searchTitle: "ボイドダイバー：アビスからの脱出 | 公式サイト",
-    searchDescription: "深淵に呑まれた都市へ潜る、2.5DピクセルアートのアクションRPG。最大3人で遺物を回収して生還し、骨董品店「BALUSHA」を営みながら次の探索に備えよう。",
+    searchDescription: "最大3人で協力して深淵を探索する2.5DのエクストラクションアクションRPG。持ち帰った遺物を骨董品店「BALUSHA」で売り、次の探索資金を稼ぎます。",
     navAbout:"概要", navGameplay:"ゲームプレイ", navFeatures:"ゲームプレイ", navDivers:"ダイバー", navMedia:"スクリーンショット", navRoadmap:"ロードマップ", navNews:"ニュース", navEvents:"イベント", navWishlist:"Steamでウィッシュリスト",
     heroPresents:"",
     heroTagline:"潜れ / 探れ / 脱出せよ",
@@ -170,7 +170,7 @@ window.I18N = {
   },
   zh: {
     searchTitle: "虚空潜者：逃出深渊 | 官方网站",
-    searchDescription: "在这款 2.5D 像素风动作 RPG 中，潜入被深渊吞噬的城市。最多 3 人合作回收遗物、活着撤离，再经营古董店 BALUSHA，为下一次下潜做准备。",
+    searchDescription: "这款 2.5D 搜打撤动作 RPG 支持最多 3 人组队探索深渊。玩家在古董店 BALUSHA 出售带回的遗物，为下一次下潜筹集资金。",
     navAbout:"关于", navGameplay:"游戏玩法", navFeatures:"游戏玩法", navDivers:"潜者", navMedia:"截图", navRoadmap:"路线图", navNews:"新闻", navEvents:"活动", navWishlist:"添加到Steam愿望单",
     heroPresents:"",
     heroTagline:"下潜 / 探索 / 逃脱",
@@ -228,23 +228,11 @@ window.I18N = {
 
 (function () {
   var LANGS = ["ko","zh","en","ja"];
-  var HTMLLANG = { en:"en", ko:"ko", ja:"ja", zh:"zh-CN" };
-  function apply(lang, updateUrl) {
+  var HTMLLANG = { en:"en", ko:"ko", ja:"ja", zh:"zh-Hans" };
+  function apply(lang) {
     if (LANGS.indexOf(lang) < 0) lang = "ko";
     var dict = window.I18N[lang];
     document.documentElement.setAttribute("lang", HTMLLANG[lang]);
-    document.title = dict.searchTitle;
-    var searchMeta = {
-      description: dict.searchDescription,
-      "og:title": dict.searchTitle,
-      "og:description": dict.searchDescription,
-      "og:locale": {en:"en_US",ko:"ko_KR",zh:"zh_CN",ja:"ja_JP"}[lang]
-    };
-    Object.keys(searchMeta).forEach(function (key) {
-      var attribute = key === "description" ? "name" : "property";
-      var tag = document.querySelector('meta[' + attribute + '="' + key + '"]');
-      if (tag) tag.content = searchMeta[key];
-    });
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       var v = dict[el.getAttribute("data-i18n")];
       if (v != null) el.innerHTML = v;
@@ -271,13 +259,8 @@ window.I18N = {
       });
     });
     document.querySelectorAll(".lang-btn").forEach(function (b) {
-      b.setAttribute("aria-pressed", b.getAttribute("data-lang") === lang ? "true" : "false");
+      b.setAttribute("aria-current", b.getAttribute("data-lang") === lang ? "page" : "false");
     });
-    var artwork = document.querySelector('meta[property="og:image:alt"]');
-    if (artwork) {
-      if (!artwork.dataset.original) artwork.dataset.original = artwork.content;
-      artwork.content = lang === "ja" ? document.querySelector('meta[property="og:site_name"]').content + " 公式アートワーク" : artwork.dataset.original;
-    }
     document.querySelectorAll('a[href^="https://store.steampowered.com/"]').forEach(function (a) {
       var url = new URL(a.href);
       url.searchParams.set("l", {ko:"koreana",en:"english",zh:"schinese",ja:"japanese"}[lang]);
@@ -286,31 +269,38 @@ window.I18N = {
     document.querySelectorAll('a[href^="https://redbrickhouse.gg/"]').forEach(function (a) {
       var url = new URL(a.href);
       url.pathname = {ko:"/",en:"/en/",zh:"/zh/",ja:"/ja/"}[lang];
-      if (lang === "ko") url.searchParams.set("lang", "ko");
-      else url.searchParams.delete("lang");
+      url.searchParams.delete("lang");
       a.href = url.href;
     });
-    if (updateUrl) {
-      var url = new URL(location.href);
-      url.searchParams.set("lang", lang);
-      history.replaceState(null, "", url.pathname + url.search + url.hash);
-    }
     try { localStorage.setItem("vd_lang", lang); } catch (e) {}
   }
-  window.setLang = function (lang) { apply(lang, true); };
-  function initial() {
-    try {
-      var q = new URLSearchParams(location.search).get("lang");
-      if (q && LANGS.indexOf(q) >= 0) return q;
-    } catch (e) {}
-    var l = null;
-    try { l = localStorage.getItem("vd_lang"); } catch (e) {}
-    if (l && LANGS.indexOf(l) >= 0) return l;
-    if (/^ja(?:-|$)/i.test(navigator.language || "")) return "ja";
-    return "en";
+  // Each published language has its own HTML, including the default at /.
+  function languageURL(lang) {
+    var locale = lang === "zh" ? "zh-Hans" : lang;
+    var alternate = document.querySelector('link[hreflang="' + locale + '"]');
+    var url = new URL(location.href);
+    url.pathname = new URL(alternate.href).pathname;
+    url.searchParams.delete("lang");
+    return url;
   }
-  if (document.readyState !== "loading") apply(initial());
-  else document.addEventListener("DOMContentLoaded", function () { apply(initial()); });
+  function languageLinks() {
+    document.querySelectorAll("a.lang-btn").forEach(function (a) {
+      a.href = languageURL(a.dataset.lang).href;
+    });
+  }
+  function initial() {
+    // Accept old shared ?lang= links without changing this document's canonical.
+    var requested = new URLSearchParams(location.search).get("lang");
+    if (LANGS.indexOf(requested) >= 0) {
+      location.replace(languageURL(requested).href);
+      return;
+    }
+    apply(document.documentElement.lang.split("-")[0]);
+    languageLinks();
+    window.addEventListener("hashchange", languageLinks);
+  }
+  if (document.readyState !== "loading") initial();
+  else document.addEventListener("DOMContentLoaded", initial);
 })();
 
 /* gameplay highlight captions */

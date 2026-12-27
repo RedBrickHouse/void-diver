@@ -4,13 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>VOID DIVER: Escape from the Abyss | Official Website</title>
-<meta name="description" content="Dive into a city swallowed by the Abyss in this 2.5D pixel art action RPG. Recover relics, escape with up to 3 players, and run the BALUSHA antique shop.">
+<meta name="description" content="Up to three players explore the Abyss in this 2.5D extraction action RPG. At the antique shop BALUSHA, they sell recovered relics to fund their next dive.">
 <meta name="robots" content="index, follow">
 <meta name="googlebot" content="index, follow">
 <link rel="canonical" href="https://voiddiver.net/">
+<link rel="alternate" hreflang="ko" href="https://voiddiver.net/ko/">
+<link rel="alternate" hreflang="en" href="https://voiddiver.net/">
+<link rel="alternate" hreflang="zh-Hans" href="https://voiddiver.net/zh/">
+<link rel="alternate" hreflang="ja" href="https://voiddiver.net/ja/">
+<link rel="alternate" hreflang="x-default" href="https://voiddiver.net/">
 <meta name="theme-color" content="#05070a">
 <meta property="og:title" content="VOID DIVER: Escape from the Abyss | Official Website">
-<meta property="og:description" content="Dive into a city swallowed by the Abyss in this 2.5D pixel art action RPG. Recover relics, escape with up to 3 players, and run the BALUSHA antique shop.">
+<meta property="og:description" content="Up to three players explore the Abyss in this 2.5D extraction action RPG. At the antique shop BALUSHA, they sell recovered relics to fund their next dive.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://voiddiver.net/img/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -22,8 +27,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<script src="i18n.js?v=20261227-search"></script>
+<link rel="stylesheet" href="style.css?v=20261227-intl">
+<script src="i18n.js?v=20261227-intl"></script>
 <script src="i18n3.js?v=20261218-refresh"></script>
 <meta property="og:locale" content="en_US">
 <meta property="og:image:type" content="image/jpeg">
@@ -43,9 +48,14 @@
     "虚空潜者：逃出深渊",
     "ボイドダイバー：アビスからの脱出"
   ],
-  "url": "https://voiddiver.net/"
+  "url": "https://voiddiver.net/",
+  "description": "Up to three players explore the Abyss in this 2.5D extraction action RPG. At the antique shop BALUSHA, they sell recovered relics to fund their next dive.",
+  "inLanguage": "en"
 }
 </script>
+<meta name="twitter:title" content="VOID DIVER: Escape from the Abyss | Official Website">
+<meta name="twitter:description" content="Up to three players explore the Abyss in this 2.5D extraction action RPG. At the antique shop BALUSHA, they sell recovered relics to fund their next dive.">
+<meta name="twitter:image:alt" content="VOID DIVER official artwork">
 </head>
 <body>
 <div class="progress" id="progress"></div>
@@ -71,12 +81,12 @@
       <a href="#media" data-i18n="navMedia">Media</a>
       <a href="#roadmap" data-i18n="navRoadmap">Roadmap</a>
       <div class="lang-switch" role="group" aria-label="Language" data-ja-aria="言語">
-        <button class="lang-btn" data-lang="ko" lang="ko" aria-label="한국어" onclick="setLang('ko')">KR</button>
-        <button class="lang-btn" data-lang="en" lang="en" aria-label="English" onclick="setLang('en')">EN</button>
-        <button class="lang-btn" data-lang="zh" lang="zh" aria-label="中文" onclick="setLang('zh')">CN</button>
-        <button class="lang-btn" data-lang="ja" lang="ja" aria-label="日本語" onclick="setLang('ja')">JP</button>
+        <a class="lang-btn" data-lang="ko" aria-label="한국어" aria-current="false" href="/ko/" hreflang="ko" lang="ko">KR</a>
+        <a class="lang-btn active" data-lang="en" aria-label="English" aria-current="page" href="/" hreflang="en" lang="en">EN</a>
+        <a class="lang-btn" data-lang="zh" aria-label="中文" aria-current="false" href="/zh/" hreflang="zh-Hans" lang="zh-Hans">CN</a>
+        <a class="lang-btn" data-lang="ja" aria-label="日本語" aria-current="false" href="/ja/" hreflang="ja" lang="ja">JP</a>
       </div>
-      <a class="nav-cta" href="https://store.steampowered.com/app/3438920/" target="_blank" rel="noopener" data-i18n="navWishlist">Wishlist on Steam</a>
+      <a class="nav-cta" href="https://store.steampowered.com/app/3438920/?l=english" target="_blank" rel="noopener" data-i18n="navWishlist">Wishlist on Steam</a>
     </nav>
     <button class="nav-toggle" id="navToggle" aria-label="Menu" data-ja-aria="メニュー" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
@@ -90,11 +100,11 @@
   <div class="hero-inner">
     <img src="img/logo.png" alt="VOID DIVER — Escape from the Abyss" class="hero-logo game-logo" data-logo="img/">
     <p class="hero-tagline" data-i18n="heroTagline">Dive / Explore / Escape</p>
-    <p class="hero-sub" data-i18n="heroSub">A co-op extraction action-RPG in 2.5D pixel art<br>Run the antique shop <strong>BALUSHA</strong> and send your divers into the dungeons of the abyss<br>Recover the relics buried there, and escape alive!</p>
+    <p class="hero-sub" data-i18n="heroSub">A co-op extraction action-RPG in 2.5D pixel art<br>Run the antique shop <strong>BALUSHA</strong> and send your divers into dungeons of the abyss<br>Recover buried relics and escape alive!</p>
     <div class="hero-cta">
-      <a class="btn btn-primary" href="https://store.steampowered.com/app/3438920/" target="_blank" rel="noopener" data-i18n="heroWishlist">Wishlist on Steam</a>
-      <a class="btn btn-ghost" href="#trailer" data-i18n="heroTrailer">Watch trailer</a>
-      <a class="btn btn-ghost" href="https://discord.gg/voiddiver" target="_blank" rel="noopener" data-i18n="heroDiscord">Join the Discord</a>
+      <a class="btn btn-primary" href="https://store.steampowered.com/app/3438920/?l=english" target="_blank" rel="noopener" data-i18n="heroWishlist">Wishlist on Steam</a>
+      <a class="btn btn-ghost" href="#trailer" data-i18n="heroTrailer">Watch Trailer</a>
+      <a class="btn btn-ghost" href="https://discord.gg/voiddiver" target="_blank" rel="noopener" data-i18n="heroDiscord">Join Our Discord</a>
     </div>
   </div>
   <a class="hero-scroll" href="#loop" data-i18n="v3HeroScroll">Begin the descent</a>
@@ -104,7 +114,7 @@
 <section id="loop">
   <div class="wrap diptych-head reveal">
     <p class="kicker" data-i18n="v3TwoLabel">Above &amp; below</p>
-    <h2 data-i18n="v3TwoTitle">Two worlds, one loop</h2>
+    <h2 data-i18n="v3TwoTitle">Two worlds at once</h2>
     <p class="lead" data-i18n="v3TwoSub">Run a shop on the surface. Send divers into the abyss below. One feeds the other.</p>
   </div>
   <div class="diptych">
@@ -113,8 +123,8 @@
       <div class="dip-veil"></div>
       <div class="dip-body">
         <p class="dip-kicker" data-i18n="v3ShopKicker">Above</p>
-        <h3 data-i18n="v3ShopTitle">The shop</h3>
-        <p data-i18n="v3ShopDesc">BALUSHA sits on the surface. Display your relics, hire clerks, and haggle with VIPs &mdash; the takings bankroll your next descent.</p>
+        <h3 data-i18n="v3ShopTitle">The Shop</h3>
+        <p data-i18n="v3ShopDesc">Manage BALUSHA on the surface: display relics, hire clerks, and haggle with VIPs to fund your next descent.</p>
       </div>
     </div>
     <div class="dip abyss">
@@ -122,8 +132,8 @@
       <div class="dip-veil"></div>
       <div class="dip-body">
         <p class="dip-kicker" data-i18n="v3AbyssKicker">Below</p>
-        <h3 data-i18n="v3AbyssTitle">The dive</h3>
-        <p data-i18n="v3AbyssDesc">The abyss waits beneath. Send divers into ever-changing dungeons, face what lurks there, and bring the relics back alive.</p>
+        <h3 data-i18n="v3AbyssTitle">The Dive</h3>
+        <p data-i18n="v3AbyssDesc">Dive into the Abyss beneath: send divers into dungeons, face monsters, and escape alive with your loot.</p>
       </div>
     </div>
     <div class="dip-divider" aria-hidden="true"><span>↕</span></div>
@@ -143,7 +153,7 @@
     </div>
     <div class="pillar reveal">
       <figure class="pillar-art"><video src="media/clip-dungeon.mp4" poster="img/shot-1.jpg" autoplay muted loop playsinline preload="none"></video></figure>
-      <div class="pillar-copy"><p class="pillar-num">02</p><h3 data-i18n="feat3Title">Dungeons that change</h3><p data-i18n="feat3Desc">The dungeon wears a different face every run. A memorized route won&rsquo;t save you.</p></div>
+      <div class="pillar-copy"><p class="pillar-num">02</p><h3 data-i18n="feat3Title">Shifting Dungeons</h3><p data-i18n="feat3Desc">The dungeon’s layout shifts with every single run. Memorized paths and strategies are useless here.</p></div>
     </div>
     <div class="pillar reveal">
       <figure class="pillar-art"><video src="media/clip-darkyoung.mp4" poster="img/shot-7.jpg" autoplay muted loop playsinline preload="none"></video></figure>
@@ -175,7 +185,7 @@
     <div class="divers-copy reveal">
       <p class="kicker" data-i18n="diversLabel">The divers</p>
       <h2>Raven</h2>
-      <p class="diver-role" data-i18n="diverRole">Playable diver &middot; joined in the Raven update</p>
+      <p class="diver-role" data-i18n="diverRole">Playable diver · joined in the Raven update</p>
       <p data-i18n="diverBio1">Raven, a silver-haired diver who fights with a pistol, joined in the April 2026 update.</p>
       <p class="muted" data-i18n="diverBio2">The November 2026 CBT introduced Ming, a new staff-wielding diver.</p>
       <div class="diver-clip"><video src="media/clip-raven.mp4" poster="img/shot-9.jpg" autoplay muted loop playsinline preload="none"></video></div>
@@ -187,17 +197,17 @@
 <section class="section voices" id="voices">
   <div class="wrap">
     <header class="section-head reveal">
-      <p class="kicker" data-i18n="vcKicker">다이버들의 한마디</p>
-      <h2 data-i18n="vcTitle">데모를 플레이한 다이버들</h2>
-      <p class="lead" data-i18n="vcLead">데모를 플레이한 분들이 남긴 후기입니다.</p>
+      <p class="kicker" data-i18n="vcKicker">What divers say</p>
+      <h2 data-i18n="vcTitle">Divers who played the demo</h2>
+      <p class="lead" data-i18n="vcLead">What demo playtesters had to say.</p>
     </header>
   </div>
   <div class="voices-rail" id="voicesRail">
-    <article class="vcard"><span class="vc-emoji" aria-hidden="true">🔥</span><p class="vc-quote" data-i18n="vc1">친구 셋이서 끝까지 내려가는 손맛이 미쳤어요. 한 판이 한 판으로 안 끝납니다.</p><div class="vc-foot"><span class="vc-who"><b class="vc-name" data-i18n="vc1n">Volt</b></span><span class="vc-date">2026.06</span></div></article>
-    <article class="vcard"><span class="vc-emoji" aria-hidden="true">💀</span><p class="vc-quote" data-i18n="vc2">상자인 줄 알고 손 댔다가 미믹한테 당했네요. 그 뒤로 모든 상자를 의심합니다.</p><div class="vc-foot"><span class="vc-who"><b class="vc-name" data-i18n="vc2n">naptime</b></span><span class="vc-date">2026.04</span></div></article>
-    <article class="vcard"><span class="vc-emoji" aria-hidden="true">🗺️</span><p class="vc-quote" data-i18n="vc3">던전이 매번 바뀌니까 외운 길이 통하질 않아요. 매 다이브가 새 판처럼 긴장됩니다.</p><div class="vc-foot"><span class="vc-who"><b class="vc-name" data-i18n="vc3n">Mara99</b></span><span class="vc-date">2026.05</span></div></article>
-    <article class="vcard"><span class="vc-emoji" aria-hidden="true">🏪</span><p class="vc-quote" data-i18n="vc4">내려가는 것도 좋지만 지상에서 가게 꾸리는 재미가 의외로 큽니다. 두 게임을 한 번에.</p><div class="vc-foot"><span class="vc-who"><b class="vc-name" data-i18n="vc4n">tincan</b></span><span class="vc-date">2026.06</span></div></article>
-    <article class="vcard"><span class="vc-emoji" aria-hidden="true">⚔️</span><p class="vc-quote" data-i18n="vc5">보스가 죽을 때마다 전장을 새로 짜요. 마지막 페이즈 버텨내고 유물 들었을 때 짜릿했습니다.</p><div class="vc-foot"><span class="vc-who"><b class="vc-name" data-i18n="vc5n">Jonas_K</b></span><span class="vc-date">2026.04</span></div></article>
+    <article class="vcard"><span class="vc-emoji" aria-hidden="true">🔥</span><p class="vc-quote" data-i18n="vc1">Going all the way down as a group of three friends feels unreal. One run never ends as one run.</p><div class="vc-foot"><span class="vc-who"><b class="vc-name" data-i18n="vc1n">Volt</b></span><span class="vc-date">2026.06</span></div></article>
+    <article class="vcard"><span class="vc-emoji" aria-hidden="true">💀</span><p class="vc-quote" data-i18n="vc2">Reached for a chest and a mimic got me. I’ve suspected every chest since.</p><div class="vc-foot"><span class="vc-who"><b class="vc-name" data-i18n="vc2n">naptime</b></span><span class="vc-date">2026.04</span></div></article>
+    <article class="vcard"><span class="vc-emoji" aria-hidden="true">🗺️</span><p class="vc-quote" data-i18n="vc3">The dungeon changes every time, so memorized routes don’t work. Every dive feels brand new.</p><div class="vc-foot"><span class="vc-who"><b class="vc-name" data-i18n="vc3n">Mara99</b></span><span class="vc-date">2026.05</span></div></article>
+    <article class="vcard"><span class="vc-emoji" aria-hidden="true">🏪</span><p class="vc-quote" data-i18n="vc4">Diving is great, but running the shop up top is surprisingly fun. Two games in one.</p><div class="vc-foot"><span class="vc-who"><b class="vc-name" data-i18n="vc4n">tincan</b></span><span class="vc-date">2026.06</span></div></article>
+    <article class="vcard"><span class="vc-emoji" aria-hidden="true">⚔️</span><p class="vc-quote" data-i18n="vc5">The boss remakes the arena each time it falls. Surviving the last phase and grabbing the relic was a rush.</p><div class="vc-foot"><span class="vc-who"><b class="vc-name" data-i18n="vc5n">Jonas_K</b></span><span class="vc-date">2026.04</span></div></article>
   </div>
 </section>
 
@@ -215,7 +225,7 @@
     <header class="section-head reveal">
       <p class="kicker" data-i18n="mediaLabel">Screenshots</p>
       <h2 data-i18n="mediaTitle">Screenshots</h2>
-      <a class="head-link" href="https://store.steampowered.com/app/3438920/" target="_blank" rel="noopener" data-i18n="mediaTrailer">See more on Steam &rarr;</a>
+      <a class="head-link" href="https://store.steampowered.com/app/3438920/?l=english" target="_blank" rel="noopener" data-i18n="mediaTrailer">See more on Steam →</a>
     </header>
     <div class="gallery" id="gallery">
       <button class="shot" data-full="img/shot-1.jpg"><img src="img/shot-1.jpg" alt="Diving an abyssal dungeon" data-ja-alt="深淵のダンジョンへ潜行" loading="lazy"></button>
@@ -235,10 +245,10 @@
   <div class="wrap">
     <header class="section-head reveal"><p class="kicker" data-i18n="eventsLabel">Events</p><h2 data-i18n="eventsTitle">On-site Updates</h2></header>
     <div class="events-grid">
-      <article class="event-card reveal"><h3 data-i18n="evBitTitle">BIC Festival 2026</h3><p data-i18n="evBitDesc">Met players at our booth in Busan, August 14&ndash;16, 2026.</p></article>
+      <article class="event-card reveal"><h3 data-i18n="evBitTitle">BIC Festival 2026</h3><p data-i18n="evBitDesc">Met players at our booth in Busan, August 14–16, 2026.</p></article>
       <article class="event-card reveal"><h3 data-i18n="evExpoTitle">G-STAR 2026 recap</h3><p data-i18n="evExpoDesc"><a id="gstarRecap" href="https://store.steampowered.com/news/app/3438920/view/695404803470131206?l=english" target="_blank" rel="noopener">Met players in Busan on November 19–22, 2026. With feedback from the show, the team is preparing for the January 20, 2027 full release.</a></p></article>
     </div>
-    <p class="press-label reveal" data-i18n="pressLabel">Key art &amp; press &middot; roadmap published March 2026</p>
+    <p class="press-label reveal" data-i18n="pressLabel">Key art &amp; press · roadmap published March 2026</p>
     <div class="press-strip reveal">
       <button class="shot" data-full="img/pax-keyart.jpg"><img src="img/pax-keyart.jpg" alt="PAX key art" data-ja-alt="PAXキービジュアル" loading="lazy"></button>
       <button class="shot" data-full="img/poster-bitsummit.jpg"><img src="img/poster-bitsummit.jpg" alt="BitSummit 2026 poster" data-ja-alt="BitSummit 2026のポスター" loading="lazy"></button>
@@ -254,7 +264,7 @@
     <header class="section-head reveal"><p class="kicker" data-i18n="roadLabel">Roadmap</p><h2 data-i18n="roadTitle">Road to full release</h2></header>
     <div class="road-grid">
       <article class="road done reveal"><p class="road-when" data-i18n="road1When">October 28, 2026</p><h3 data-i18n="road1Title">Public demo closed</h3><ul data-i18n="road1List"><li>Steam demo availability has ended</li><li>A return date has not been announced</li><li>Demo saves carry over to the full release</li></ul></article>
-      <article class="road next reveal"><p class="road-when" data-i18n="road2When">November 2&ndash;16, 2026 (KST)</p><h3><span data-nosnippet data-i18n="road2Title">CBT concluded</span></h3><ul data-i18n="road2List"><li>Ended November 16, 2026 at 23:59 KST</li><li>CBT saves do not carry over to the demo or full release</li></ul></article>
+      <article class="road next reveal"><p class="road-when" data-i18n="road2When">November 2–16, 2026 (KST)</p><h3><span data-nosnippet data-i18n="road2Title">CBT concluded</span></h3><ul data-i18n="road2List"><li>Ended November 16, 2026 at 23:59 KST</li><li>CBT saves do not carry over to the demo or full release</li></ul></article>
       <article class="road next reveal"><p class="road-when" data-i18n="road3When"><a href="https://store.steampowered.com/news/app/3438920/view/695404169725477830?l=english" target="_blank" rel="noopener">January 20, 2027</a></p><h3 data-i18n="road3Title">Full release planned</h3><ul data-i18n="road3List"><li>Full main story and new chapters</li><li>Character traits and expanded equipment</li><li>More BALUSHA management and lounge activities</li></ul></article>
     </div>
   </div>
@@ -270,18 +280,18 @@
     <p data-i18n="v2CommunitySub">Wishlist VOID DIVER on Steam and join the official Discord to follow it all the way down.</p>
     <img class="community-emotes" src="img/emotes.jpg" alt="In-game emotes" data-ja-alt="ゲーム内のエモート" loading="lazy">
     <div class="hero-cta">
-      <a class="btn btn-primary" href="https://store.steampowered.com/app/3438920/" target="_blank" rel="noopener" data-i18n="heroWishlist">Wishlist on Steam</a>
-      <a class="btn btn-ghost" href="https://discord.gg/voiddiver" target="_blank" rel="noopener" data-i18n="heroDiscord">Join the Discord</a>
+      <a class="btn btn-primary" href="https://store.steampowered.com/app/3438920/?l=english" target="_blank" rel="noopener" data-i18n="heroWishlist">Wishlist on Steam</a>
+      <a class="btn btn-ghost" href="https://discord.gg/voiddiver" target="_blank" rel="noopener" data-i18n="heroDiscord">Join Our Discord</a>
     </div>
   </div>
 </section>
 
 <!-- FOOTER -->
 <footer class="foot">
-  <div class="wrap partners"><a class="partner" href="https://redbrickhouse.gg/" target="_blank" rel="noopener"><img class="p-logo" src="img/rbh-logo.svg" alt="RED BRICK HOUSE" width="228" height="66"></a><span class="p-sep" aria-hidden="true"></span><div class="partner"><img class="p-dev-logo" src="img/nemo-logo.png" alt="Studio Nemo" loading="lazy"></div></div>
+  <div class="wrap partners"><a class="partner" href="https://redbrickhouse.gg/en/" target="_blank" rel="noopener"><img class="p-logo" src="img/rbh-logo.svg" alt="RED BRICK HOUSE" width="228" height="66"></a><span class="p-sep" aria-hidden="true"></span><div class="partner"><img class="p-dev-logo" src="img/nemo-logo.png" alt="Studio Nemo" loading="lazy"></div></div>
   <div class="wrap foot-inner">
     <nav class="foot-links">
-      <a href="https://store.steampowered.com/app/3438920/" target="_blank" rel="noopener">Steam</a>
+      <a href="https://store.steampowered.com/app/3438920/?l=english" target="_blank" rel="noopener">Steam</a>
       <a href="https://discord.gg/voiddiver" target="_blank" rel="noopener">Discord</a>
       <a href="https://www.youtube.com/@VoidDiverOfficial" target="_blank" rel="noopener">YouTube</a>
       <a href="https://x.com/studionemo_de" target="_blank" rel="noopener">X</a>

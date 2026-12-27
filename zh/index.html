@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>虚空潜者：逃出深渊 | 官方网站</title>
+<meta name="description" content="这款 2.5D 搜打撤动作 RPG 支持最多 3 人组队探索深渊。玩家在古董店 BALUSHA 出售带回的遗物，为下一次下潜筹集资金。">
+<meta name="robots" content="index, follow">
+<meta name="googlebot" content="index, follow">
+<link rel="canonical" href="https://voiddiver.net/zh/">
+<link rel="alternate" hreflang="ko" href="https://voiddiver.net/ko/">
+<link rel="alternate" hreflang="en" href="https://voiddiver.net/">
+<link rel="alternate" hreflang="zh-Hans" href="https://voiddiver.net/zh/">
+<link rel="alternate" hreflang="ja" href="https://voiddiver.net/ja/">
+<link rel="alternate" hreflang="x-default" href="https://voiddiver.net/">
+<meta name="theme-color" content="#05070a">
+<meta property="og:title" content="虚空潜者：逃出深渊 | 官方网站">
+<meta property="og:description" content="这款 2.5D 搜打撤动作 RPG 支持最多 3 人组队探索深渊。玩家在古董店 BALUSHA 出售带回的遗物，为下一次下潜筹集资金。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://voiddiver.net/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://voiddiver.net/zh/">
+<meta property="og:site_name" content="VOID DIVER">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://voiddiver.net/img/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=20261227-intl">
+<script src="/i18n.js?v=20261227-intl"></script>
+<script src="/i18n3.js?v=20261218-refresh"></script>
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="VOID DIVER 官方图片">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 64x64 128x128 256x256" type="image/x-icon">
+<link rel="icon" href="/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/img/favicon-96.png" sizes="96x96" type="image/png">
+<link rel="icon" href="/img/favicon-192.png" sizes="192x192" type="image/png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "VOID DIVER",
+  "alternateName": [
+    "보이드 다이버",
+    "VOID DIVER: Escape from the Abyss",
+    "虚空潜者：逃出深渊",
+    "ボイドダイバー：アビスからの脱出"
+  ],
+  "url": "https://voiddiver.net/",
+  "description": "这款 2.5D 搜打撤动作 RPG 支持最多 3 人组队探索深渊。玩家在古董店 BALUSHA 出售带回的遗物，为下一次下潜筹集资金。",
+  "inLanguage": "zh-Hans"
+}
+</script>
+<meta name="twitter:title" content="虚空潜者：逃出深渊 | 官方网站">
+<meta name="twitter:description" content="这款 2.5D 搜打撤动作 RPG 支持最多 3 人组队探索深渊。玩家在古董店 BALUSHA 出售带回的遗物，为下一次下潜筹集资金。">
+<meta name="twitter:image:alt" content="VOID DIVER 官方图片">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<aside class="sonar" id="sonar" aria-hidden="true">
+  <span class="sonar-label" data-ja="深度">DEPTH</span>
+  <div class="sonar-track" id="sonarTrack">
+    <span class="sonar-fill" id="sonarFill"></span>
+    <span class="sonar-bob" id="sonarBob"></span>
+  </div>
+  <div class="sonar-read"><b id="sonarNum">0</b><i>m</i></div>
+</aside>
+<div class="vignette" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="VOID DIVER"><img src="/img/logo-cn.png" alt="VOID DIVER" class="brand-logo game-logo" data-logo="/img/"></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#loop" data-i18n="v3TwoLabel">地上与深渊</a>
+      <a href="#gameplay" data-i18n="navGameplay">游戏玩法</a>
+      <a href="#divers" data-i18n="navDivers">潜者</a>
+      <a href="#media" data-i18n="navMedia">截图</a>
+      <a href="#roadmap" data-i18n="navRoadmap">路线图</a>
+      <div class="lang-switch" role="group" aria-label="Language" data-ja-aria="言語">
+        <a class="lang-btn" data-lang="ko" aria-label="한국어" aria-current="false" href="/ko/" hreflang="ko" lang="ko">KR</a>
+        <a class="lang-btn" data-lang="en" aria-label="English" aria-current="false" href="/" hreflang="en" lang="en">EN</a>
+        <a class="lang-btn active" data-lang="zh" aria-label="中文" aria-current="page" href="/zh/" hreflang="zh-Hans" lang="zh-Hans">CN</a>
+        <a class="lang-btn" data-lang="ja" aria-label="日本語" aria-current="false" href="/ja/" hreflang="ja" lang="ja">JP</a>
+      </div>
+      <a class="nav-cta" href="https://store.steampowered.com/app/3438920/?l=schinese" target="_blank" rel="noopener" data-i18n="navWishlist">添加到Steam愿望单</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" data-ja-aria="メニュー" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <video class="hero-media" id="heroMedia" autoplay muted loop playsinline poster="/img/keyart.jpg" preload="metadata"><source src="/media/hero.mp4" type="video/mp4"></video>
+  <div class="hero-veil"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-inner">
+    <img src="/img/logo-cn.png" alt="VOID DIVER — Escape from the Abyss" class="hero-logo game-logo" data-logo="/img/">
+    <p class="hero-tagline" data-i18n="heroTagline">下潜 / 探索 / 逃脱</p>
+    <p class="hero-sub" data-i18n="heroSub">一款以 2.5D 像素艺术打造的合作撤离动作RPG<br>化身古董店「<strong>BALUSHA</strong>」的店主，把潜者送进深渊地牢<br>回收沉睡其中的遗物，活着逃出去！</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="https://store.steampowered.com/app/3438920/?l=schinese" target="_blank" rel="noopener" data-i18n="heroWishlist">添加到Steam愿望单</a>
+      <a class="btn btn-ghost" href="#trailer" data-i18n="heroTrailer">观看预告</a>
+      <a class="btn btn-ghost" href="https://discord.gg/voiddiver" target="_blank" rel="noopener" data-i18n="heroDiscord">加入Discord</a>
+    </div>
+  </div>
+  <a class="hero-scroll" href="#loop" data-i18n="v3HeroScroll">潜入深渊</a>
+</section>
+
+<!-- DIPTYCH: two worlds -->
+<section id="loop">
+  <div class="wrap diptych-head reveal">
+    <p class="kicker" data-i18n="v3TwoLabel">地上与深渊</p>
+    <h2 data-i18n="v3TwoTitle">两个世界，环环相扣</h2>
+    <p class="lead" data-i18n="v3TwoSub">地上经营店铺，向脚下的深渊派遣潜者。两边相互支撑。</p>
+  </div>
+  <div class="diptych">
+    <div class="dip shop">
+      <video src="/media/clip-shop.mp4" poster="/img/shot-5.jpg" autoplay muted loop playsinline preload="none"></video>
+      <div class="dip-veil"></div>
+      <div class="dip-body">
+        <p class="dip-kicker" data-i18n="v3ShopKicker">地上</p>
+        <h3 data-i18n="v3ShopTitle">古董店</h3>
+        <p data-i18n="v3ShopDesc">地上有 BALUSHA。摆出遗物、雇上店员、与 VIP 讨价还价，这些进账就是下一次下潜的本钱。</p>
+      </div>
+    </div>
+    <div class="dip abyss">
+      <video src="/media/clip-extraction.mp4" poster="/img/shot-1.jpg" autoplay muted loop playsinline preload="none"></video>
+      <div class="dip-veil"></div>
+      <div class="dip-body">
+        <p class="dip-kicker" data-i18n="v3AbyssKicker">深渊</p>
+        <h3 data-i18n="v3AbyssTitle">下潜</h3>
+        <p data-i18n="v3AbyssDesc">脚下，深渊正等着。把潜者送进不断变化的地牢，迎战潜伏其中的存在，把遗物活着带回来。</p>
+      </div>
+    </div>
+    <div class="dip-divider" aria-hidden="true"><span>↕</span></div>
+  </div>
+</section>
+
+<!-- PILLARS -->
+<section class="section" id="gameplay">
+  <div class="wrap">
+    <header class="section-head reveal">
+      <p class="kicker" data-i18n="v2GameplayLabel">游戏玩法</p>
+      <h2 data-i18n="featTitle">核心玩法</h2>
+    </header>
+    <div class="pillar reveal">
+      <figure class="pillar-art"><video src="/media/clip-coop.mp4" poster="/img/shot-11.jpg" autoplay muted loop playsinline preload="none"></video></figure>
+      <div class="pillar-copy"><p class="pillar-num">01</p><h3 data-i18n="feat1Title">3人合作</h3><p data-i18n="feat1Desc">最多3人组队攻略地牢——纯合作（PvE）体验。</p></div>
+    </div>
+    <div class="pillar reveal">
+      <figure class="pillar-art"><video src="/media/clip-dungeon.mp4" poster="/img/shot-1.jpg" autoplay muted loop playsinline preload="none"></video></figure>
+      <div class="pillar-copy"><p class="pillar-num">02</p><h3 data-i18n="feat3Title">不断变化的地牢</h3><p data-i18n="feat3Desc">地牢每次都换一张脸，背熟的路根本派不上用场。</p></div>
+    </div>
+    <div class="pillar reveal">
+      <figure class="pillar-art"><video src="/media/clip-darkyoung.mp4" poster="/img/shot-7.jpg" autoplay muted loop playsinline preload="none"></video></figure>
+      <div class="pillar-copy"><p class="pillar-num">03</p><h3 data-i18n="feat7Title">区域异常</h3><p data-i18n="feat7Desc">异常现象像天气一样随机出现，为地牢带来变数，对潜者与怪物同样生效。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- THREATS -->
+<section class="section threats">
+  <div class="wrap">
+    <header class="section-head reveal">
+      <p class="kicker" data-i18n="v3ThreatLabel">地牢威胁</p>
+      <h2 data-i18n="v3ThreatTitle">深渊的怪物</h2>
+      <p class="lead" data-i18n="v3ThreatDesc">伪装成宝箱的拟态怪、凶悍的精英怪物，以及灵魂收集者这样的多阶段 Boss，正在地牢各处等着你。</p>
+    </header>
+    <div class="threat-grid reveal">
+      <figure class="threat"><video src="/media/clip-scythe.mp4" poster="/img/shot-3.jpg" autoplay muted loop playsinline preload="none"></video><figcaption data-i18n="hl5">灵魂收集者</figcaption></figure>
+      <figure class="threat"><video src="/media/clip-hatman.mp4" poster="/img/shot-4.jpg" autoplay muted loop playsinline preload="none"></video><figcaption data-i18n="hl3">精英怪物</figcaption></figure>
+      <figure class="threat"><video src="/media/clip-boss.mp4" poster="/img/shot-9.jpg" autoplay muted loop playsinline preload="none"></video><figcaption data-i18n="hl4">Boss战</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- DIVERS -->
+<section class="section divers" id="divers">
+  <div class="wrap divers-grid">
+    <figure class="diver-art reveal"><img src="/img/raven.png" alt="Raven, a playable diver" data-ja-alt="プレイアブルダイバーのRaven" loading="lazy"></figure>
+    <div class="divers-copy reveal">
+      <p class="kicker" data-i18n="diversLabel">潜者</p>
+      <h2>Raven</h2>
+      <p class="diver-role" data-i18n="diverRole">可操作潜者 · 于 Raven 更新登场</p>
+      <p data-i18n="diverBio1">手持手枪的银发潜者Raven于2026年4月更新中加入。</p>
+      <p class="muted" data-i18n="diverBio2">2026年11月的CBT新增了使用长棍的潜者Ming。</p>
+      <div class="diver-clip"><video src="/media/clip-raven.mp4" poster="/img/shot-9.jpg" autoplay muted loop playsinline preload="none"></video></div>
+    </div>
+  </div>
+</section>
+
+<!-- VOICES -->
+<section class="section voices" id="voices">
+  <div class="wrap">
+    <header class="section-head reveal">
+      <p class="kicker" data-i18n="vcKicker">潜者们的一句话</p>
+      <h2 data-i18n="vcTitle">玩过试玩的潜者们</h2>
+      <p class="lead" data-i18n="vcLead">试玩玩家们的留言。</p>
+    </header>
+  </div>
+  <div class="voices-rail" id="voicesRail">
+    <article class="vcard"><span class="vc-emoji" aria-hidden="true">🔥</span><p class="vc-quote" data-i18n="vc1">我们三个朋友一起潜到底的手感太爽了。一局根本停不下来。</p><div class="vc-foot"><span class="vc-who"><b class="vc-name" data-i18n="vc1n">Volt</b></span><span class="vc-date">2026.06</span></div></article>
+    <article class="vcard"><span class="vc-emoji" aria-hidden="true">💀</span><p class="vc-quote" data-i18n="vc2">以为是宝箱伸手就被拟态怪偷袭了。从那以后我怀疑每一个宝箱。</p><div class="vc-foot"><span class="vc-who"><b class="vc-name" data-i18n="vc2n">naptime</b></span><span class="vc-date">2026.04</span></div></article>
+    <article class="vcard"><span class="vc-emoji" aria-hidden="true">🗺️</span><p class="vc-quote" data-i18n="vc3">地牢每次都在变，记下的路根本没用。每次下潜都像全新一局般紧张。</p><div class="vc-foot"><span class="vc-who"><b class="vc-name" data-i18n="vc3n">Mara99</b></span><span class="vc-date">2026.05</span></div></article>
+    <article class="vcard"><span class="vc-emoji" aria-hidden="true">🏪</span><p class="vc-quote" data-i18n="vc4">下潜很棒，但在地上经营店铺意外地有意思。两个游戏一次玩到。</p><div class="vc-foot"><span class="vc-who"><b class="vc-name" data-i18n="vc4n">tincan</b></span><span class="vc-date">2026.06</span></div></article>
+    <article class="vcard"><span class="vc-emoji" aria-hidden="true">⚔️</span><p class="vc-quote" data-i18n="vc5">Boss每次倒下都会重塑战场。熬过最后阶段拿到遗物的那一刻太过瘾了。</p><div class="vc-foot"><span class="vc-who"><b class="vc-name" data-i18n="vc5n">Jonas_K</b></span><span class="vc-date">2026.04</span></div></article>
+  </div>
+</section>
+
+<!-- TRAILER -->
+<section class="section" id="trailer">
+  <div class="wrap">
+    <header class="section-head reveal"><p class="kicker" data-i18n="trailerLabel">预告</p><h2 data-i18n="trailerTitle">预告片</h2></header>
+    <div class="trailer-frame reveal"><video src="/media/trailer.mp4" poster="/img/keyart.jpg" controls preload="none" playsinline></video></div>
+  </div>
+</section>
+
+<!-- MEDIA -->
+<section class="section" id="media">
+  <div class="wrap">
+    <header class="section-head reveal">
+      <p class="kicker" data-i18n="mediaLabel">截图</p>
+      <h2 data-i18n="mediaTitle">截图</h2>
+      <a class="head-link" href="https://store.steampowered.com/app/3438920/?l=schinese" target="_blank" rel="noopener" data-i18n="mediaTrailer">在Steam查看更多 →</a>
+    </header>
+    <div class="gallery" id="gallery">
+      <button class="shot" data-full="/img/shot-1.jpg"><img src="/img/shot-1.jpg" alt="Diving an abyssal dungeon" data-ja-alt="深淵のダンジョンへ潜行" loading="lazy"></button>
+      <button class="shot" data-full="/img/shot-3.jpg"><img src="/img/shot-3.jpg" alt="Facing the Soul Collector" data-ja-alt="ソウルコレクターとの対決" loading="lazy"></button>
+      <button class="shot" data-full="/img/shot-4.jpg"><img src="/img/shot-4.jpg" alt="An elite encounter" data-ja-alt="エリートモンスターとの遭遇" loading="lazy"></button>
+      <button class="shot" data-full="/img/shot-7.jpg"><img src="/img/shot-7.jpg" alt="Boss battle" data-ja-alt="ボス戦" loading="lazy"></button>
+      <button class="shot" data-full="/img/shot-10.jpg"><img src="/img/shot-10.jpg" alt="A blood-ringed boss arena" data-ja-alt="血の輪に囲まれたボスの闘技場" loading="lazy"></button>
+      <button class="shot" data-full="/img/shot-9.jpg"><img src="/img/shot-9.jpg" alt="Eldritch confrontation" data-ja-alt="異形の怪物との対決" loading="lazy"></button>
+      <button class="shot" data-full="/img/shot-11.jpg"><img src="/img/shot-11.jpg" alt="Co-op against a field boss" data-ja-alt="仲間とフィールドボスに挑む" loading="lazy"></button>
+      <button class="shot" data-full="/img/shot-2.jpg"><img src="/img/shot-2.jpg" alt="Preparing a diver" data-ja-alt="ダイバーの準備" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS + PRESS -->
+<section class="section" id="events">
+  <div class="wrap">
+    <header class="section-head reveal"><p class="kicker" data-i18n="eventsLabel">活动</p><h2 data-i18n="eventsTitle">现场报道</h2></header>
+    <div class="events-grid">
+      <article class="event-card reveal"><h3 data-i18n="evBitTitle">BIC Festival 2026</h3><p data-i18n="evBitDesc">2026年8月14–16日，在釜山BIC展位与玩家见面。</p></article>
+      <article class="event-card reveal"><h3 data-i18n="evExpoTitle">G-STAR 2026 回顾</h3><p data-i18n="evExpoDesc"><a id="gstarRecap" href="https://store.steampowered.com/news/app/3438920/view/695404803470131206?l=schinese" target="_blank" rel="noopener">2026年11月19日至22日在釜山与玩家见面。团队结合现场反馈，为2027年1月20日正式发售做准备。</a></p></article>
+    </div>
+    <p class="press-label reveal" data-i18n="pressLabel">主视觉与媒体资料 · 路线图发布于2026年3月</p>
+    <div class="press-strip reveal">
+      <button class="shot" data-full="/img/pax-keyart.jpg"><img src="/img/pax-keyart.jpg" alt="PAX key art" data-ja-alt="PAXキービジュアル" loading="lazy"></button>
+      <button class="shot" data-full="/img/poster-bitsummit.jpg"><img src="/img/poster-bitsummit.jpg" alt="BitSummit 2026 poster" data-ja-alt="BitSummit 2026のポスター" loading="lazy"></button>
+      <button class="shot" data-full="/img/ad-japan.jpg"><img src="/img/ad-japan.jpg" alt="Japan advertisement" data-ja-alt="日本向け広告" loading="lazy"></button>
+      <button class="shot" data-full="/img/roadmap.jpg"><img src="/img/roadmap.jpg" alt="Historical roadmap published in March 2026" data-ja-alt="2026年3月公開の過去のロードマップ" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section class="section" id="roadmap">
+  <div class="wrap">
+    <header class="section-head reveal"><p class="kicker" data-i18n="roadLabel">路线图</p><h2 data-i18n="roadTitle">正式发售前的计划</h2></header>
+    <div class="road-grid">
+      <article class="road done reveal"><p class="road-when" data-i18n="road1When">2026年10月28日</p><h3 data-i18n="road1Title">公开试玩已结束</h3><ul data-i18n="road1List"><li>Steam公开试玩已停止提供</li><li>重新开放时间尚未确定</li><li>试玩存档可继承至正式版</li></ul></article>
+      <article class="road next reveal"><p class="road-when" data-i18n="road2When">2026年11月2–16日（KST）</p><h3><span data-nosnippet data-i18n="road2Title">CBT 已结束</span></h3><ul data-i18n="road2List"><li>已于2026年11月16日23:59 KST结束</li><li>CBT存档不会继承至试玩版或正式版</li></ul></article>
+      <article class="road next reveal"><p class="road-when" data-i18n="road3When"><a href="https://store.steampowered.com/news/app/3438920/view/695404169725477830?l=schinese" target="_blank" rel="noopener">2027年1月20日</a></p><h3 data-i18n="road3Title">计划正式发售</h3><ul data-i18n="road3List"><li>完整主线故事与新章节</li><li>角色专属特性与更多装备</li><li>扩充BALUSHA经营与休息室玩法</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<!-- COMMUNITY -->
+<section class="community" id="join">
+  <div class="community-bg" style="background-image:url('/img/capsule.jpg')"></div>
+  <div class="community-veil"></div>
+  <div class="wrap community-inner reveal">
+    <p class="kicker" data-i18n="communityLabel">社区</p>
+    <h2 data-i18n="v2CommunityTitle">一起下潜吧</h2>
+    <p data-i18n="v2CommunitySub">把《VOID DIVER》加进 Steam 愿望单，再来官方 Discord，一路同行到底。</p>
+    <img class="community-emotes" src="/img/emotes.jpg" alt="In-game emotes" data-ja-alt="ゲーム内のエモート" loading="lazy">
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="https://store.steampowered.com/app/3438920/?l=schinese" target="_blank" rel="noopener" data-i18n="heroWishlist">添加到Steam愿望单</a>
+      <a class="btn btn-ghost" href="https://discord.gg/voiddiver" target="_blank" rel="noopener" data-i18n="heroDiscord">加入Discord</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="foot">
+  <div class="wrap partners"><a class="partner" href="https://redbrickhouse.gg/zh/" target="_blank" rel="noopener"><img class="p-logo" src="/img/rbh-logo.svg" alt="RED BRICK HOUSE" width="228" height="66"></a><span class="p-sep" aria-hidden="true"></span><div class="partner"><img class="p-dev-logo" src="/img/nemo-logo.png" alt="Studio Nemo" loading="lazy"></div></div>
+  <div class="wrap foot-inner">
+    <nav class="foot-links">
+      <a href="https://store.steampowered.com/app/3438920/?l=schinese" target="_blank" rel="noopener">Steam</a>
+      <a href="https://discord.gg/voiddiver" target="_blank" rel="noopener">Discord</a>
+      <a href="https://www.youtube.com/@VoidDiverOfficial" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://x.com/studionemo_de" target="_blank" rel="noopener">X</a>
+    </nav>
+  </div>
+  <div class="wrap foot-fine"><p data-i18n="footFine">《VOID DIVER》及所有美术、角色与商标均归 Nemo Studio / LoadComplete 所有。</p></div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lb-close" id="lbClose" aria-label="Close" data-ja-aria="閉じる">&times;</button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous" data-ja-aria="前の画像">&lsaquo;</button>
+  <img id="lbImg" alt="">
+  <button class="lb-nav lb-next" id="lbNext" aria-label="Next" data-ja-aria="次の画像">&rsaquo;</button>
+</div>
+
+<script src="/v3.js"></script>
+</body>
+</html>
